@@ -9,7 +9,7 @@
 body {
 /*     font-family: 'Fira Code', monospace; */ 
     font-family: 'Lucida Grande';    
-    background: url('IMG/System/backgrund.jpg') no-repeat center center/cover;
+    background: url('/img/System/backgrund.jpg') no-repeat center center/cover;
     color: white;
     display: flex;
     flex-direction: column;
@@ -865,4 +865,24 @@ body.dark-mode .form {
 
 
 
+}
+
+/* ---- Tillägg för React-versionen ---- */
+
+/* React lägger allt i <div id="root">. "contents" gör att body:s flex-layout
+   fungerar precis som innan. */
+#root {
+    display: contents;
+}
+
+/* Prototyp-länkarna är nu <a class="project-btn"> istället för <button><a> */
+a.project-btn {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-size: 0.9rem;
+}
+
+.themmode-toggle img {
+    cursor: pointer;
 }
